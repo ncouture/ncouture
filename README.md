@@ -1,65 +1,46 @@
 <div>
-  <h1 align="center">
-    <a href="https://github.com/ncouture?tab=repositories&q=&type=source&language=&sort=stargazers" ping="https://httpbin.web.app/click/github,com/ncouture/">Free Software Portfolio</a> of
-    <a href="https://www.linkedin.com/in/nicolascouture" ping="https://httpbin.web.app/click/github,com/ncouture/">Nicolas Couture</a>
-  </h1>
-
-  <h4 align="center">Technical Founder</h4>
-
-  <h3 align="center">
-    <a href="https://www.stormvault.net" ping="https://httpbin.web.app/click/github,com/ncouture/">
-      Stormvault Networks
-    </a>
-  </h3>
-
   <div align="center">
-    <a href="https://www.stormvault.net/">
       <img 
         width="128"
         height="128"
         src="https://github.com/ncouture/ncouture/blob/main/imgs/stormvault-networks-256x256.png" />
-    </a>
 <h5 align="center">North America - Montréal, Québec, Canada</h5>
 </div>  
 
-<div align="center">
-  <h1>Hi, I'm Nick.</h1>
-  <h2>Thank you for checkout out my GitHub profile. 👋</h2>
-  <p><strong>Entrepreneur | Cloud & Security Engineer | Linux & Automation Passionate</strong></p>
-</div>
+# Hi, I'm Nick. 👋
+## 🌳 About Me
+<div><em> </em></div>
+I build systems that don’t flinch. For twenty-five years, I’ve stripped away fragile complexity to create infrastructure so resilient and deliberate that teams forget it was ever hard. I've supported, developed, built, rescued, transformed, migrated, refactored, architected, integrated, and owned mission-critical enterprise systems in banks, across hospitals, and in other fields of computing.
 
----
-
-
-## 🌳 Continuously Growing
-
-Highly self-driven IT professional with deep expertise in **Linux**, **cloud infrastructure**, **security (IAM/PAM)**, and automation. I've built and run mission-critical systems in healthcare, banking, and SaaS—plus independently maintained a complex BaaS solution for over 7 years with minimal intervention.
-
-Architected, developed, and shipped highly-complex "conscienscious" telephony assistants through resilient cloud solutions and operational excellence as Technical Founder of **Stormvault Networks**.
-
-
-### 🛠️ Technical Strengths
-- **Core**: Linux/UNIX, Infrastructure as Code, CI/CD
-- **Security**: Threat modeling, honeypots, network scanning, IAM/PAM for enterprise
-- **Cloud & Dev**: Python, automation, complex system troubleshooting
-- **Other**: Healthcare IT systems, entrepreneurship in SaaS
-
-## Featured Projects
-- [MockSSH](https://github.com/ncouture/MockSSH)
-- [Python Search Engine](https://github.com/ncouture/python-search-engine)
-- [Cast Magic](https://github.com/ncouture/cast-magic)
-
-## 👨‍💻 About Me
-I am a self-driven, results-oriented IT professional with a passion for UNIX-like systems, automation, and operational excellence. My diverse background spans enterprise security (IAM/PAM) for Fortune 500 companies, healthcare IT infrastructure, and running a successful SaaS business autonomously for over 7 years.
-
-### 💡 Cultural Catalyst: 
+### 💡 Cultural Catalyst
 I thrive on digital collaboration. I champion transparency, real-time feedback, and open documentation to spark remarkable outcomes in team settings.
+
+### 🛡️ Architectural Creed
+I solve for truth at the foundation: clean primitives, zero-trust integrity, and radical simplicity. If a system requires midnight heroics to stay online, it isn’t finished—it’s broken.
+
+### ⚡ Relentless Restraint
+Complexity is easy; restraint is hard. I eliminate brittle dependencies and automate the unglamorous essentials so teams can ship boldly without fearing the deploy.
+
+### 🚀 The Frontier
+From raw UNIX kernels to real-time AI orchestration, I anchor bleeding-edge capability to battle-tested foundations—turning volatile technology into quiet, dependable bedrock.
+
+## 🛠️ Technical Strengths
+- **Core**: Linux/UNIX, infrastructure as code, CI/CD
+- **Security**: Threat modeling, basic digital forensics, penetration testing, vulnerability reporting, IAM/PAM
+- **Cloud & Dev**: Software and cloud infrastructure development, cloud infrastructure operations, site reliability engineering
+- **Other**: Healthcare information technologies, enterprise systems governance, ownership, and operational excellence
 
 ### 🏗️ Master of Automation:
 Rooted in UNIX philosophies, I build CI/CD pipelines, optimize workflows, and deliver future-resistant, standard-driven solutions.
 
 ### 🛡️ Security Focused:
-Deeply experienced with Identity & Access Management (IAM/PAM), threat modeling, network onitoring, and custom honeypots.
+Deeply experienced with Identity & Access Management (IAM/PAM), threat modeling, network monitoring, penetration testing, vulnerability assessment, and running honeypots.
+
+
+## Featured Projects
+- [MockSSH](https://github.com/ncouture/MockSSH)
+- [Bluetooth Sniffle](https://github.com/ncouture/bluetooth-sniffle)
+- [Python Search Engine](https://github.com/ncouture/python-search-engine)
 
 ## 🤝 Let's Connect
 ```I'm not here to sell you magic; I'm here to roll up my sleeves and help you build lasting, high-quality solutions your business deserves```
