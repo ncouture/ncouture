@@ -39,7 +39,7 @@ Deeply experienced with Identity & Access Management (IAM/PAM), threat modeling,
 
 ## Featured Projects
 - [MockSSH](https://github.com/ncouture/MockSSH)
-- [Bluetooth Sniffle](https://github.com/ncouture/bluetooth-sniffle)
+- [AirTell](https://github.com/ncouture/AirTell)
 - [Python Search Engine](https://github.com/ncouture/python-search-engine)
 
 ## 🤝 Let's Connect
