@@ -42,6 +42,7 @@ Deeply experienced with Identity & Access Management (IAM/PAM), threat modeling,
 - [AirTell](https://github.com/ncouture/AirTell)
 - [NostrRadar](https://github.com/ncouture/NostrRadar)
 - [Python Search Engine](https://github.com/ncouture/python-search-engine)
+- [Agentic Ellipsis](https://github.com/ncouture/agentic-ellipsis/tree/feature/interrogation-drill-simulator)
 
 ## 🤝 Let's Connect
 ```I'm not here to sell you magic; I'm here to roll up my sleeves and help you build lasting, high-quality solutions your business deserves```
