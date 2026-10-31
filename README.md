@@ -40,6 +40,7 @@ Deeply experienced with Identity & Access Management (IAM/PAM), threat modeling,
 ## Featured Projects
 - [MockSSH](https://github.com/ncouture/MockSSH)
 - [AirTell](https://github.com/ncouture/AirTell)
+- [NostrRadar](https://github.com/ncouture/NostrRadar)
 - [Python Search Engine](https://github.com/ncouture/python-search-engine)
 
 ## 🤝 Let's Connect
